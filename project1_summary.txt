@@ -1,0 +1,2 @@
+Sales Dashboard (Power BI)
+Cleaned 9,900+ rows of retail sales data and built a dashboard showing sales, profit, region, category and yearly trends. Found that Technology sells the most, sales were highest in 2017, and Tables lose money.
